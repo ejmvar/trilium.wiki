@@ -13,3 +13,14 @@ Welcome to the trilium wiki!
   Accept new tag, qualifier, format
   Show by note, name, qualifier
 
+### Git integration
+- Allow git repo from HOIST level
+- allow continuous pull/push
+
+### MsVsCode integration
+- Allow MsVsCode as note editor
+- Allow MsVsCode code execution from note editor
+- Allow attach of running logs under code note
+- Allow attach of testing logs under code note
+- Allow attach of local references (variables, constants, external references) under code note
+
