@@ -24,3 +24,6 @@ Welcome to the trilium wiki!
 - Allow attach of testing logs under code note
 - Allow attach of local references (variables, constants, external references) under code note
 
+### Allow multiple backend databases
+- Allow many at the same time (easy backend migration)
+
